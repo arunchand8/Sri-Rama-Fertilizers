@@ -1,0 +1,53 @@
+.text-dark-green {
+  color: #1b5e20 !important;
+}
+
+/* 💡 ప్రొడక్ట్ ఇమేజ్ కంటైనర్ పర్ఫెక్ట్ అలైన్‌మెంట్ */
+.card-img-container {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+/* 💡 ప్రీమియం హోవర్ ఎఫెక్ట్స్ */
+.transition-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.transition-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.transition-card:hover .card-image {
+  transform: scale(1.05);
+}
+
+/* 💡 టెక్స్ట్ రెండు లైన్ల తర్వాత కట్ అవ్వడానికి (రెస్పాన్సివ్ క్లాస్) */
+.text-truncate-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  height: 44px;
+}
+
+/* 💡 వాట్సాప్ బ్రాండ్ కలర్స్ */
+.btn-whatsapp {
+  background-color: #25d366 !important;
+  transition: background-color 0.2s ease;
+}
+
+.btn-whatsapp:hover {
+  background-color: #128c7e !important;
+}

@@ -1,0 +1,113 @@
+:root {
+  --agri-green: #165A33;
+  --agri-dark-green: #0A361D;
+  --vision-gold: #A67C00;
+  --mission-bg: #E8F5E9;
+  --mission-border: #C8E6C9;
+  --vision-bg: #FFF8E1;
+  --vision-border: #FFECB3;
+  --light-bg-section: #F8F9FA;
+}
+
+.text-agri-green {
+  color: var(--agri-green) !important;
+}
+
+.text-agri-dark-green {
+  color: var(--agri-dark-green) !important;
+}
+
+.text-vision-gold {
+  color: var(--vision-gold) !important;
+}
+
+.z-index-10 {
+  position: relative;
+  z-index: 10;
+}
+
+/* --- HERO SECTION BACKGROUND OVERLAY LOGIC --- */
+.hero-section {
+  min-height: 600px;
+  background-color: #fff;
+}
+
+.hero-bg-image {
+  top: 0;
+  left: 0;
+  background-size: cover; 
+  background-position: top right; 
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+.hero-bg-image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.96) 55%, rgba(255, 255, 255, 0.4) 100%);
+}
+
+/* Desktop Screens Layout (Large Displays >= 992px) */
+@media (min-width: 992px) {
+  .hero-section {
+    height: 85vh; 
+    min-height: 650px;
+  }
+  
+  .hero-bg-image::before {
+    background: linear-gradient(to right, 
+      rgba(255, 255, 255, 1) 0%, 
+      rgba(255, 255, 255, 0.95) 45%, 
+      rgba(255, 255, 255, 0.7) 55%, 
+      rgba(255, 255, 255, 0) 100%
+    );
+  }
+}
+
+.hero-description {
+  max-width: 580px;
+  line-height: 1.7;
+}
+
+.feature-circle {
+  width: 60px;
+  height: 60px;
+  background-color: #E8F5E9; 
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+}
+
+/* --- MISSION & VISION CUSTOM CARDS STYLING --- */
+.bg-light-section {
+  background-color: var(--light-bg-section);
+}
+
+.card-mission {
+  background-color: var(--mission-bg);
+  border: 1px solid var(--mission-border);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+  transition: transform 0.2s ease;
+}
+
+.card-vision {
+  background-color: var(--vision-bg);
+  border: 1px solid var(--vision-border);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+  transition: transform 0.2s ease;
+}
+
+.card-mission:hover, .card-vision:hover {
+  transform: translateY(-2px);
+}
+
+.icon-wrapper {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

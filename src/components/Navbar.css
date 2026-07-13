@@ -1,0 +1,82 @@
+:root {
+  --brand-green: #1b5e20;       
+  --light-green-hover: #2e7d32; 
+  --accent-gold: #ffb300;       
+}
+
+/* Desktop Smooth Hover Effect (992px and up) */
+@media (min-width: 992px) {
+  .custom-hover-dropdown {
+    position: relative;
+  }
+
+  .custom-hover-dropdown .dropdown-menu {
+    display: block !important;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    background-color: #ffffff;
+    border-radius: 8px;
+    top: 100%;
+    pointer-events: none;
+  }
+
+  .custom-hover-dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+}
+
+/* Mobile Styling (Under 992px) */
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    background-color: var(--brand-green);
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+  }
+  
+  /* 💡 క్లీన్ అప్: అనవసరమైన !important లు తీసేసి స్ట్రీమ్‌లైన్ చేసాం */
+  .custom-hover-dropdown .dropdown-menu {
+    display: none;
+    position: static !important;
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: none;
+    padding-left: 0;
+  }
+
+  .custom-hover-dropdown .dropdown-menu.show {
+    display: block;
+  }
+  
+  .dropdown-item {
+    color: #fff !important;
+  }
+  
+  .dropdown-item:hover {
+    background-color: var(--light-green-hover) !important;
+  }
+}
+
+.bg-brand-green {
+  background-color: var(--brand-green) !important; 
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.9) !important;
+  transition: color 0.25s ease-in-out;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: var(--accent-gold) !important; 
+}
+
+.dropdown-item:hover {
+  background-color: #f4f9f4;
+  color: var(--brand-green) !important;
+}

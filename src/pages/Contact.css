@@ -1,0 +1,64 @@
+:root {
+  --agri-green: #165A33;
+  --agri-dark-green: #0A361D;
+}
+
+.text-agri-green {
+  color: var(--agri-green) !important;
+}
+
+.text-agri-dark-green {
+  color: var(--agri-dark-green) !important;
+}
+
+.bg-agri-green {
+  background-color: var(--agri-green) !important;
+  border-color: var(--agri-green) !important;
+}
+
+.bg-agri-green:hover {
+  background-color: var(--agri-dark-green) !important;
+}
+
+.tracking-wider {
+  letter-spacing: 0.08em;
+}
+
+/* Contact Info Cards Hover Effect */
+.contact-info-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-info-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05) !important;
+}
+
+.icon-box {
+  width: 56px;
+  height: 56px;
+}
+
+.hover-green:hover {
+  color: var(--agri-green) !important;
+}
+
+/* Custom Form Input Styling */
+.custom-input {
+  padding: 0.75rem 1rem;
+  border-color: #dee2e6;
+  border-radius: 0.5rem;
+  background-color: #f8f9fa;
+  transition: all 0.2s ease;
+}
+
+.custom-input:focus {
+  background-color: #ffffff;
+  border-color: var(--agri-green);
+  box-shadow: 0 0 0 0.25rem rgba(22, 90, 51, 0.15);
+}
+
+.form-label {
+  font-size: 0.9rem;
+  color: #495057;
+}

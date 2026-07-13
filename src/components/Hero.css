@@ -1,0 +1,84 @@
+/* --- Hero Carousel Styles --- */
+.hero-carousel-wrapper {
+  height: 70vh; 
+  min-height: 480px;
+  background-color: #0b290d; 
+}
+
+@media (min-width: 768px) {
+  .hero-carousel-wrapper {
+    height: 85vh; 
+  }
+}
+
+.hero-slide {
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-size: cover;
+  background-position: center bottom;
+  /* 💡 ఆప్టిమైజేషన్: హార్డ్‌వేర్ యాక్సిలరేషన్ ఆన్ చేసాం, మొబైల్ లో బ్లర్ లేదా లాగ్ అవ్వదు */
+  will-change: opacity, transform;
+  transform: translateZ(0);
+}
+
+.hero-slide.active {
+  opacity: 1;
+  z-index: 2;
+}
+
+/* Animations */
+.hero-slide.active .slide-title {
+  animation: fadeInUp 0.6s ease forwards;
+}
+.hero-slide.active .slide-desc {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) translateZ(0);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) translateZ(0);
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-slide {
+    background-position: right bottom !important;
+  }
+  .hero-slide h1 {
+    font-size: 2rem !important;
+  }
+  .hero-slide p {
+    font-size: 0.95rem !important;
+  }
+}
+
+.carousel-dots {
+  bottom: 25px;
+  z-index: 10;
+}
+
+.dot-indicator {
+  width: 12px;
+  height: 12px;
+  transition: all 0.3s ease;
+}
+
+.dot-indicator.active-dot {
+  width: 28px; 
+  border-radius: 6px !important;
+}
+
+.hover-scale {
+  transition: transform 0.2s ease;
+}
+.hover-scale:hover {
+  transform: scale(1.05);
+}

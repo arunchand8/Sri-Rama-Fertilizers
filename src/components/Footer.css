@@ -1,0 +1,30 @@
+.bg-footer-dark {
+  background-color: #1b5e20 !important;
+}
+
+.tracking-wider {
+  letter-spacing: 0.08em;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  transition: all 0.25s ease-in-out;
+  font-size: 0.9rem;
+  display: inline-block;
+}
+
+.footer-links a:hover {
+  color: #ffb300 !important;
+  padding-left: 4px; 
+}
+
+@media (max-width: 767.98px) {
+  .footer-links, .store-info-list {
+    padding-left: 0 !important;
+  }
+  
+  .store-info-list li i {
+    margin-top: 2px;
+  }
+}
