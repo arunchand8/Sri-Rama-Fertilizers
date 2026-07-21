@@ -1,16 +1,33 @@
-# React + Vite
+# 🌾 Sri Rama Fertilizers
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, high-performance, and fully responsive web application designed for **Sri Rama Fertilizers**. This platform empowers local farmers to explore premium seeds, certified pesticides, and high-grade fertilizers, enabling them to connect and make business enquiries directly via WhatsApp.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ⚡ Key Features & Optimizations
 
-## React Compiler
+*   **DRY Architecture:** Highly optimized codebase using central utility helpers (`helpers.js`) to completely eliminate duplicate logic across product categories.
+*   **Direct WhatsApp Dispatch:** Product enquiry buttons and Contact Form submissions format the data elegantly and seamlessly redirect the user to WhatsApp for instant communication.
+*   **Smart Hero Carousel:** Features smooth hardware-accelerated animations (GPU optimized) and automatically pauses auto-play on mouse hover to deliver an enhanced user experience.
+*   **Self-Hosted Typography:** Uses local font hosting via `@fontsource/poppins` to boost performance, reduce external network latency, and ensure 100% data privacy (GDPR compliance).
+*   **Robust Form Validation:** Built-in validation mechanics powered by `react-toastify` for real-time success and error notifications.
+*   **Clean Responsive Design:** Built using a mobile-first approach with Bootstrap 5 and custom pixel-perfect CSS.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+*   **Frontend Library:** React.js (Vite)
+*   **Styling & UI:** Bootstrap 5 & Custom CSS
+*   **Icons:** Bootstrap Icons & Optimized inline SVGs
+*   **Routing:** React Router DOM
+*   **Notifications:** React Toastify
+*   **Fonts:** Fontsource Poppins (Self-hosted)
+
+---
+
+## Install dependencies
+npm install
+
+## Run the development server
+npm run dev
